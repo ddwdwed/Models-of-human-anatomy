@@ -36,6 +36,10 @@ This tutorial shows the shortcuts:
 [![Z-Anatomy video](https://img.youtube.com/vi/JIxJnw1ARhs/0.jpg)](https://www.youtube.com/watch?v=JIxJnw1ARhs)  
 
 
+## Vietnamese terminology
+
+[Tiếng Việt](translations/README.md) adds an optional Vietnamese glossary by Đỗ Thái Bình and instructions for using it with Z-Translate in Blender 4.5 LTS.
+
 ## LICENSE
 
 See the [Z-Anatomy license document](https://docs.google.com/document/d/1vEr0rKQdBe8EoU-WrbZ06LeP9Zig0FhvkxwH-zSGHoM/edit?tab=t.0#heading=h.dxist1y53h8t).
